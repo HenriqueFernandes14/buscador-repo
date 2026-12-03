@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Repository Finder</title>
+    <link rel="stylesheet" href="./css/style.css">
+  </head>
+  <body>
+    <main class="app">
+      <header class="app-header">
+        <h1>GitHub Repository Finder</h1>
+      </header>
+
+      <section class="search-section" aria-label="Pesquisa de repositórios">
+        <label for="repository-search">Pesquisar repositórios</label>
+        <input
+          id="repository-search"
+          name="repository-search"
+          type="search"
+          placeholder="Digite uma palavra-chave"
+          autocomplete="off"
+        >
+      </section>
+
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+      <section id="repository-results" class="repository-results" aria-label="Resultados da pesquisa"></section>
+    </main>
+
+    <script src="./script/script.js" defer></script>
+  </body>
+</html>
